@@ -1,29 +1,20 @@
-// @ts-check
-import { defineConfig, envField } from 'astro/config';
-import vue from '@astrojs/vue';
-import mdx from '@astrojs/mdx';
-import icon from 'astro-icon';
-import sitemap from '@astrojs/sitemap';
-import { ViteToml } from 'vite-plugin-toml';
-import tailwindcss from '@tailwindcss/vite';
-
-// https://astro.build/config
+import { safeMarkdown } from "./portal/lib/markdown.mjs";
+import { defineConfig } from "astro/config";
+import sitemap from "@astrojs/sitemap";
+import icon from "astro-icon";
+import { ViteToml } from "vite-plugin-toml";
+import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
-  site: "https://bestmeditationapps.com",
+  markdown: { remarkPlugins: [safeMarkdown] },
+  srcDir: "./portal",
+  site: process.env.SITE_URL || "http://localhost:4321",
+  base: process.env.BASE_PATH || "/",
+  output: "static",
+  trailingSlash: "always",
+  devToolbar: { enabled: false },
   integrations: [
-    vue(),
-    mdx(),
-    icon(),
-    sitemap()
+    icon({ include: { lucide: ["*"] } }),
+    sitemap({ filter: (url) => !url.endsWith("/404/") }),
   ],
-  vite: {
-    plugins: [tailwindcss(), ViteToml()]
-  },
-  env: {
-    schema: {
-      POSTHOG_API_KEY: envField.string({ context: "client", access: "public", optional: true }),
-      POSTHOG_API_HOST: envField.string({ context: "client", access: "public", optional: true }),
-      NOTION_TOKEN: envField.string({ context: "server", access: "secret", optional: true })
-    }
-  }
+  vite: { plugins: [tailwindcss(), ViteToml()] },
 });

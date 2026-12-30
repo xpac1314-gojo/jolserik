@@ -1,125 +1,60 @@
-<div align="center">
-  <h1>Minted Directory Astro</h1>
-  <p>Markdown driven directory template. Built with Astro and Tailwindcss. Optimized for SEO. Beautiful Customizable Style</p>
-</div>
+# ЖОЛСЕРІК · JOLSERIK V1.0.2
 
-<br/>
+**QAZAQ SKY · 哈萨克天蓝**
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/febde860-00be-408b-8a13-41953f7178e1" alt="Minted Directory Screenshot" />
-</div>
+哈萨克斯坦外籍大学生信息指南。基于 Minted Directory Astro 二次开发的独立学生项目，提供哈萨克语、中文、俄语、英语四种静态版本。
 
-<br/>
+## 本地启动
 
-## Features:
-+ 🖌️ Add listings from is possible from different formats: `markdown`, `csv`, `json`, `google sheets`, `notion`, `airtable`.
-+ 🔋 SEO optimized and programmatic SEO out of the box
-+ 💻 Pre-built components for directories.
-+ 💅 Customizable styles.
-+ 🌙 Dark/Light mode
-+ 💸 Sponsored Content
-+ 👀 Tags + Search
-
-## Getting Started
-
-### Local Development
-
-Duplicate the template then clone the repository.
-
-```sh
-git clone git@github.com:youraccount/projectname.git my-directory
-```
-
-Or use the github cli to create a repository based on the template and clone in one command:
-
-```sh
-gh repo create my-directory --template masterkram/minted-directory-astro --private --clone
-```
-
-Go to the cloned folder:
-```sh
-cd my-directory
-```
-
-Install dependencies
+环境使用 Node.js 22 或 24、pnpm 10.27.0。在项目根目录运行以下命令。
 
 ```sh
 pnpm install
-```
-
-Run the website:
-
-```sh
 pnpm dev
 ```
 
-Congrats :tada:
+打开开发服务器输出的地址。根入口按浏览器语言或已保存的选择跳转。直接进入 /zh/ 可打开中文首页。所有浏览器工具在本机运行。
 
-You can start customizing and building your directory.
-
-## Adding Content
-
-Adding content to the directory can be done using one of the following formats:
-+ markdown
-+ json
-+ csv
-+ notion
-+ google sheets
-+ airtable
-
-Remember that listings will not be shown on the live website until the site is re-built and deployed. This is done to ensure the fastest possible performance by serving static html, css and js.
-
-### Using markdown listings:
-1. add markdown files to the `src/data/directory` folder. All markdown files will be automatically loaded as listings.
-2. You must specify required properties of a listing such as title and description in the [frontmatter]() of the file
-
-### Using json listings:
-1. add a single json file: `src/data/directory/directory.json`
-2. in this json file, the root element is an array. This array can contain objects which are the listings of the directory. These require the properties of `id`, `name` and `description`.
-
-### Using csv listings:
-1. add a single csv file: `src/data/directory/directory.csv`
-2. add rows to this csv file, these require the properties of `id`, `name` and `description`.
-
-### Using google sheets listings:
-1. Create a [google sheets](https://docs.google.com/spreadsheets/u/0/) document.
-2. You need to select your table and click `Format > Convert to table`
-3. Make it publicly shareable. When you share the link. copy the id
-4. Go to `settings.toml`, here you need to set the `source=sheets` and `key = ` the copied id of the file
-
-Use this spreadsheet as a starting point: [directory google sheet data](https://docs.google.com/spreadsheets/d/1BKVVFysQT8ZuPY8hUp--jwTrN-U20TrtML0idECIWmc/edit?usp=sharing)
-
-### Using notion listings:
-
-### Using airtable listings:
-
-
-## Customization
-
-To customize the directory style:
-+ Change the `--color-primary-x00` variables, `--color-gray-x00` variables in the `src/styles/global.css`
-+ Change the font:
-  + install from [fontsource]()
-  + import font in `BaseLayout.astro`
-  + change the `--font-sans` variable in `global.css`
-+ Customize the `src/data/config/settings.toml` to your preferences.
-
-### Pre-made styles:
-- spearmint
-- peppermint
-
-### Adding Content
-
-Add listings by adding markdown files to `/src/content/directory`
-
-## Deployment
-
-Deploy as a static site for best SEO performance:
-
-```bash
-pnpm run build
+```sh
+pnpm run validate
+pnpm run check
+pnpm run test
+pnpm build
+pnpm preview
 ```
 
-## Community
+build 在构建前校验内容，将站点写入 dist/。请通过 HTTP 服务预览，以便浏览器加载模块、搜索索引和样式。部署时上传 dist 目录的内容。
 
-[Join the discord](https://discord.gg/5UbrTNzX7y)
+## 页面与功能
+
+- 首页收录六类入口、机会与近期截止提醒、学生手册、工具及纠错入口。
+- 奖学金、交换与岗位共用筛选、排序、分页、历史记录和详情布局。申请状态按亚洲阿拉木图时区动态计算。历史记录可在筛选栏中打开。
+- 数字手册含章节目录、阅读进度、更新时间、来源和相关条目。
+- 租房计算器拆分首期与月度、人均与整体成本。新生清单含五阶段 15 项任务。常用语手册含 8 个场景、80 条四语对照。
+- 跨语搜索支持快捷键、方向键、分类结果和本机历史。收藏使用稳定 ID，支持跨语言访问、JSON 导入导出及去重。
+- 真实投稿渠道配置于 portal/data/site.json。空值会显示暂未开放。
+
+## 主要文件
+
+| 位置 | 用途 |
+| --- | --- |
+| astro.config.mjs、package.json、pnpm-lock.yaml | 静态输出、部署路径、依赖与命令 |
+| src/layouts/BaseLayout.astro、src/components/app/ | 公共页面、导航、主题和页脚 |
+| src/components/directory/、src/store.js、src/lib/getListings.ts | 复用的目录卡片、查询状态与公开机会加载 |
+| src/config/settings.toml、src/styles/global.css、public/assets/ | 品牌、主题、响应式样式及本地图片 |
+| portal/pages/、portal/components/ | 四语路由、首页、目录、手册、工具及详情 |
+| portal/data/、portal/i18n/、portal/content.config.ts | JSON、Markdown、翻译、内容集合 |
+| portal/client/、portal/lib/ | 浏览器交互、状态计算、校验模型、索引与存储 |
+| scripts/、tests/ | 构建前校验、Chrome 验收及自动化测试 |
+| .github/workflows/deploy.yml | main 分支与手动触发的 Pages 工作流 |
+
+## 交付文档
+
+- [模板复用审计](TEMPLATE-AUDIT.md)
+- [内容维护、来源与待补清单](docs/CONTENT-GUIDE.md)
+- [部署与浏览器验收](docs/DEPLOYMENT.md)
+- [测试报告](docs/TEST-REPORT.md)
+- [原始 MIT 许可证](LICENSE)
+
+项目源码保留上游 Git 历史。[线上访问](https://xpac1314-gojo.github.io/jolserik/)。更新 main 分支时由 GitHub Actions 部署。正式域名和投稿地址由项目维护者确认。
+[主题更新报告](THEME-UPDATE-REPORT.md) · [版本记录](CHANGELOG.md)

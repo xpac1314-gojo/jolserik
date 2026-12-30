@@ -1,0 +1,106 @@
+{
+  "id": "replace-id",
+  "slug": "replace-slug",
+  "type": "exchange",
+  "title": {
+    "kk": "ҚазҰУ–MDU: IT магистранттарына арналған Erasmus+",
+    "zh": "哈国立与 MDU 的 Erasmus+ 信息技术硕士交流",
+    "ru": "Erasmus+ КазНУ–MDU для магистрантов IT",
+    "en": "KazNU–MDU Erasmus+ mobility for IT master’s students"
+  },
+  "summary": {
+    "kk": "2026–27 оқу жылына арналған мұрағаттық хабарландыру.",
+    "zh": "2026–27 学年赴瑞典交流的历史公告。",
+    "ru": "Архивный набор на обучение в Швеции в 2026–27 учебном году.",
+    "en": "Archived call for a year of study in Sweden in 2026–27."
+  },
+  "organization": "Al-Farabi KazNU",
+  "universityIds": [
+    "kaznu"
+  ],
+  "majorIds": [
+    "it"
+  ],
+  "degreeLevels": [
+    "Master"
+  ],
+  "cities": [],
+  "countries": [
+    "SE"
+  ],
+  "eligibility": {
+    "foreignStudents": "confirm",
+    "nationalities": [],
+    "notes": {
+      "kk": "ҚазҰУ IT магистратурасының бірінші курсы, жоғары үлгерім және ағылшын тілі B2. Азаматтық талабын нақтылаңыз.",
+      "zh": "面向哈国立信息技术专业硕士一年级，要求良好成绩及英语 B2；国籍资格需确认。",
+      "ru": "Для первого курса IT-магистратуры КазНУ с хорошей успеваемостью и английским B2. Уточните требования к гражданству.",
+      "en": "First-year KazNU IT master’s students with strong grades and B2 English. Confirm nationality eligibility."
+    }
+  },
+  "funding": {
+    "type": "Erasmus+",
+    "amount": null,
+    "currency": "EUR",
+    "notes": {
+      "kk": "Сомасы көрсетілмеген.",
+      "zh": "金额未公布。",
+      "ru": "Сумма не указана.",
+      "en": "Amount undisclosed."
+    }
+  },
+  "dates": {
+    "published": "2025-12-10",
+    "collected": "2026-12-29",
+    "opens": null,
+    "closes": "2026-01-15",
+    "verified": null
+  },
+  "source": {
+    "name": "Al-Farabi KazNU",
+    "type": "official",
+    "url": "https://farabi.university/news/100878?lang=en"
+  },
+  "verification": "pending",
+  "deadlineType": "fixed",
+  "publicationStatus": "draft",
+  "applicationStatus": "active",
+  "applicationUrl": null,
+  "tags": [
+    "IT",
+    "Erasmus+",
+    "MDU"
+  ],
+  "featured": false,
+  "facets": {
+    "programme": [
+      "Erasmus+"
+    ],
+    "duration": [
+      "2026-09 – 2027-06"
+    ],
+    "language": [
+      "English B2"
+    ]
+  },
+  "details": {
+    "materials": {
+      "kk": "Тіл сертификаты және екі деңгейдің транскриптері.",
+      "zh": "语言证明、本科及硕士成绩单。",
+      "ru": "Сертификат языка и выписки оценок бакалавриата и магистратуры.",
+      "en": "English certificate and transcripts from both degree levels."
+    },
+    "steps": {
+      "kk": "Алғашқы кезең — құжаттарды тексеру. Байланыс ресми хабарландыруда.",
+      "zh": "第一阶段为材料审核。联系渠道见原公告。",
+      "ru": "Первый этап — проверка документов. Контакты указаны в объявлении.",
+      "en": "The first stage checks eligibility. Consult the original notice for submission details."
+    },
+    "timing": {
+      "kk": "2026 жылғы қыркүйек – 2027 жылғы маусым.",
+      "zh": "2026年9月至2027年6月。",
+      "ru": "Сентябрь 2026 — июнь 2027.",
+      "en": "September 2026 to June 2027."
+    }
+  }
+}

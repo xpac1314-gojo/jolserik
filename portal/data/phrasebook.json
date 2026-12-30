@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "phrase-1",
+    "group": 0,
+    "text": {
+      "kk": "Сабақ қайда өтеді?",
+      "zh": "在哪里上课？",
+      "ru": "Где занятие?",
+      "en": "Where is the class?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-2",
+    "group": 0,
+    "text": {
+      "kk": "Кесте қайда?",
+      "zh": "课表在哪里？",
+      "ru": "Где расписание?",
+      "en": "Where is the timetable?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-3",
+    "group": 0,
+    "text": {
+      "kk": "Қайта түсіндіріңізші.",
+      "zh": "请再解释一遍。",
+      "ru": "Объясните ещё раз.",
+      "en": "Please explain again."
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-4",
+    "group": 0,
+    "text": {
+      "kk": "Кітапхана қайда?",
+      "zh": "图书馆在哪？",
+      "ru": "Где библиотека?",
+      "en": "Where is the library?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-5",
+    "group": 0,
+    "text": {
+      "kk": "Тапсырманы қашан тапсырамыз?",
+      "zh": "作业何时交？",
+      "ru": "Когда сдавать задание?",
+      "en": "When is the assignment due?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-6",
+    "group": 0,
+    "text": {
+      "kk": "Бұл орын бос па?",
+      "zh": "座位空着吗？",
+      "ru": "Это место свободно?",
+      "en": "Is this seat free?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-7",
+    "group": 0,
+    "text": {
+      "kk": "Жазып алуға бола ма?",
+      "zh": "可以记下来吗？",
+      "ru": "Можно записать?",
+      "en": "May I write it down?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-8",
+    "group": 0,
+    "text": {
+      "kk": "Сұрақ қоюға бола ма?",
+      "zh": "可以提问吗？",
+      "ru": "Можно задать вопрос?",
+      "en": "May I ask a question?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-9",
+    "group": 0,
+    "text": {
+      "kk": "Оқытушыға қалай хабарласамын?",
+      "zh": "如何联系老师？",
+      "ru": "Как связаться с преподавателем?",
+      "en": "How do I contact the instructor?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-10",
+    "group": 0,
+    "text": {
+      "kk": "Студенттік билет қайда беріледі?",
+      "zh": "哪里领学生证？",
+      "ru": "Где получить студбилет?",
+      "en": "Where can I collect my student card?"
+    },
+    "keywords": [
+      "Сабақ",
+      "学校与课堂",
+      "Учёба",
+      "Classroom"
+    ]
+  },
+  {
+    "id": "phrase-11",
+    "group": 1,
+    "text": {
+      "kk": "Пәтер бос па?",
+      "zh": "房子空着吗？",
+      "ru": "Квартира свободна?",
+      "en": "Is the flat available?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-12",
+    "group": 1,
+    "text": {
+      "kk": "Ақысы қанша?",
+      "zh": "租金多少？",
+      "ru": "Сколько стоит аренда?",
+      "en": "What is the rent?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-13",
+    "group": 1,
+    "text": {
+      "kk": "Кепілақы қанша?",
+      "zh": "押金多少？",
+      "ru": "Какой депозит?",
+      "en": "What is the deposit?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-14",
+    "group": 1,
+    "text": {
+      "kk": "Көруге бола ма?",
+      "zh": "可以看房吗？",
+      "ru": "Можно посмотреть квартиру?",
+      "en": "Can I view the flat?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-15",
+    "group": 1,
+    "text": {
+      "kk": "Интернет бар ма?",
+      "zh": "有网络吗？",
+      "ru": "Есть интернет?",
+      "en": "Is internet available?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-16",
+    "group": 1,
+    "text": {
+      "kk": "Жылу қалай қосылады?",
+      "zh": "暖气怎么开？",
+      "ru": "Как включить отопление?",
+      "en": "How do I turn on the heating?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-17",
+    "group": 1,
+    "text": {
+      "kk": "Шартты оқып шығайын.",
+      "zh": "我想先看合同。",
+      "ru": "Я хочу прочитать договор.",
+      "en": "I would like to read the contract."
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-18",
+    "group": 1,
+    "text": {
+      "kk": "Төлемге не кіреді?",
+      "zh": "费用包含什么？",
+      "ru": "Что входит в оплату?",
+      "en": "What is included in the price?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-19",
+    "group": 1,
+    "text": {
+      "kk": "Кілтті қашан аламын?",
+      "zh": "何时拿钥匙？",
+      "ru": "Когда я получу ключи?",
+      "en": "When will I get the keys?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-20",
+    "group": 1,
+    "text": {
+      "kk": "Жөндеу үшін кімге хабарласамын?",
+      "zh": "报修找谁？",
+      "ru": "К кому обратиться по поводу ремонта?",
+      "en": "Who handles repairs?"
+    },
+    "keywords": [
+      "Тұрғын үй",
+      "租房住宿",
+      "Жильё",
+      "Housing"
+    ]
+  },
+  {
+    "id": "phrase-21",
+    "group": 2,
+    "text": {
+      "kk": "Картамен төлей аламын ба?",
+      "zh": "可以刷卡吗？",
+      "ru": "Можно картой?",
+      "en": "Can I pay by card?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-22",
+    "group": 2,
+    "text": {
+      "kk": "Банкомат қайда?",
+      "zh": "ATM在哪？",
+      "ru": "Где банкомат?",
+      "en": "Where is the ATM?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-23",
+    "group": 2,
+    "text": {
+      "kk": "Комиссия қанша?",
+      "zh": "手续费多少？",
+      "ru": "Какая комиссия?",
+      "en": "What is the fee?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-24",
+    "group": 2,
+    "text": {
+      "kk": "Түбіртек беріңізші.",
+      "zh": "请给我收据。",
+      "ru": "Дайте чек, пожалуйста.",
+      "en": "A receipt, please."
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-25",
+    "group": 2,
+    "text": {
+      "kk": "Банк қашан ашылады?",
+      "zh": "银行几点开门？",
+      "ru": "Когда открывается банк?",
+      "en": "When does the bank open?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-26",
+    "group": 2,
+    "text": {
+      "kk": "Қандай құжат керек?",
+      "zh": "需要哪些材料？",
+      "ru": "Какие документы нужны?",
+      "en": "Which documents are required?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-27",
+    "group": 2,
+    "text": {
+      "kk": "Аударым келді ме?",
+      "zh": "转账到账了吗？",
+      "ru": "Перевод поступил?",
+      "en": "Has the transfer arrived?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-28",
+    "group": 2,
+    "text": {
+      "kk": "Айырбас бағамы қандай?",
+      "zh": "汇率是多少？",
+      "ru": "Какой курс обмена?",
+      "en": "What is the exchange rate?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-29",
+    "group": 2,
+    "text": {
+      "kk": "Картамды жоғалттым.",
+      "zh": "银行卡丢了。",
+      "ru": "Я потерял банковскую карту.",
+      "en": "I lost my bank card."
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-30",
+    "group": 2,
+    "text": {
+      "kk": "Талонды қайдан аламын?",
+      "zh": "哪里取号？",
+      "ru": "Где взять талон?",
+      "en": "Where do I get a queue ticket?"
+    },
+    "keywords": [
+      "Банк",
+      "银行支付",
+      "Банк",
+      "Banking"
+    ]
+  },
+  {
+    "id": "phrase-31",
+    "group": 3,
+    "text": {
+      "kk": "SIM-карта керек.",
+      "zh": "我需要SIM卡。",
+      "ru": "Нужна SIM-карта.",
+      "en": "I need a SIM card."
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-32",
+    "group": 3,
+    "text": {
+      "kk": "Қандай тарифтер бар?",
+      "zh": "有哪些套餐？",
+      "ru": "Какие есть тарифы?",
+      "en": "What plans are available?"
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-33",
+    "group": 3,
+    "text": {
+      "kk": "Айлық төлем қанша?",
+      "zh": "月费多少？",
+      "ru": "Сколько стоит месяц?",
+      "en": "What is the monthly fee?"
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-34",
+    "group": 3,
+    "text": {
+      "kk": "Қанша гигабайт кіреді?",
+      "zh": "含多少流量？",
+      "ru": "Сколько гигабайт входит?",
+      "en": "How much data is included?"
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-35",
+    "group": 3,
+    "text": {
+      "kk": "Wi-Fi құпиясөзі қандай?",
+      "zh": "无线密码是什么？",
+      "ru": "Какой пароль от Wi-Fi?",
+      "en": "What is the Wi-Fi password?"
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-36",
+    "group": 3,
+    "text": {
+      "kk": "Байланыс жоқ.",
+      "zh": "没有信号。",
+      "ru": "Нет связи.",
+      "en": "There is no signal."
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-37",
+    "group": 3,
+    "text": {
+      "kk": "Балансты қалай тексеремін?",
+      "zh": "如何查余额？",
+      "ru": "Как проверить баланс?",
+      "en": "How do I check my balance?"
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-38",
+    "group": 3,
+    "text": {
+      "kk": "Шотты қалай толтырамын?",
+      "zh": "如何充值？",
+      "ru": "Как пополнить счёт?",
+      "en": "How can I top up?"
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-39",
+    "group": 3,
+    "text": {
+      "kk": "Интернет жұмыс істемейді.",
+      "zh": "网络连不上。",
+      "ru": "Интернет не работает.",
+      "en": "The internet is not working."
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-40",
+    "group": 3,
+    "text": {
+      "kk": "Нөмірімді қалай білемін?",
+      "zh": "如何查本机号码？",
+      "ru": "Как узнать свой номер?",
+      "en": "How do I find my phone number?"
+    },
+    "keywords": [
+      "Байланыс",
+      "手机网络",
+      "Связь",
+      "Mobile & internet"
+    ]
+  },
+  {
+    "id": "phrase-41",
+    "group": 4,
+    "text": {
+      "kk": "Аялдама қайда?",
+      "zh": "车站在哪？",
+      "ru": "Где остановка?",
+      "en": "Where is the stop?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-42",
+    "group": 4,
+    "text": {
+      "kk": "Бұл автобус қайда барады?",
+      "zh": "这辆车去哪里？",
+      "ru": "Куда едет автобус?",
+      "en": "Where does this bus go?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-43",
+    "group": 4,
+    "text": {
+      "kk": "Жолақы қанша?",
+      "zh": "车费多少？",
+      "ru": "Сколько стоит проезд?",
+      "en": "How much is the fare?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-44",
+    "group": 4,
+    "text": {
+      "kk": "Қай жерде түсемін?",
+      "zh": "在哪下车？",
+      "ru": "Где мне выйти?",
+      "en": "Where should I get off?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-45",
+    "group": 4,
+    "text": {
+      "kk": "Метроға қалай барамын?",
+      "zh": "地铁怎么走？",
+      "ru": "Как пройти к метро?",
+      "en": "How do I get to the metro?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-46",
+    "group": 4,
+    "text": {
+      "kk": "Соңғы автобус қашан?",
+      "zh": "末班车几点？",
+      "ru": "Когда последний автобус?",
+      "en": "When is the last bus?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-47",
+    "group": 4,
+    "text": {
+      "kk": "Ауысып міну керек пе?",
+      "zh": "需要换乘吗？",
+      "ru": "Нужна пересадка?",
+      "en": "Do I need to change?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-48",
+    "group": 4,
+    "text": {
+      "kk": "Билет қайда сатылады?",
+      "zh": "哪里买票？",
+      "ru": "Где купить билет?",
+      "en": "Where can I buy a ticket?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-49",
+    "group": 4,
+    "text": {
+      "kk": "Осы жерде тоқтаңызшы.",
+      "zh": "请在这里停车。",
+      "ru": "Остановите здесь, пожалуйста.",
+      "en": "Please stop here."
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-50",
+    "group": 4,
+    "text": {
+      "kk": "Кампусқа жаяу баруға бола ма?",
+      "zh": "能走到校园吗？",
+      "ru": "До кампуса можно дойти пешком?",
+      "en": "Can I walk to campus?"
+    },
+    "keywords": [
+      "Көлік",
+      "公共交通",
+      "Транспорт",
+      "Transport"
+    ]
+  },
+  {
+    "id": "phrase-51",
+    "group": 5,
+    "text": {
+      "kk": "Көмек керек.",
+      "zh": "我需要帮助。",
+      "ru": "Мне нужна помощь.",
+      "en": "I need help."
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-52",
+    "group": 5,
+    "text": {
+      "kk": "Дәрігерді шақырыңызшы.",
+      "zh": "请叫医生。",
+      "ru": "Позовите врача.",
+      "en": "Please call a doctor."
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-53",
+    "group": 5,
+    "text": {
+      "kk": "Жедел жәрдем шақырыңызшы.",
+      "zh": "请叫救护车。",
+      "ru": "Вызовите скорую.",
+      "en": "Please call an ambulance."
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-54",
+    "group": 5,
+    "text": {
+      "kk": "Дәріхана қайда?",
+      "zh": "药房在哪？",
+      "ru": "Где аптека?",
+      "en": "Where is the pharmacy?"
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-55",
+    "group": 5,
+    "text": {
+      "kk": "Менің аллергиям бар.",
+      "zh": "我有过敏史。",
+      "ru": "У меня аллергия.",
+      "en": "I have an allergy."
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-56",
+    "group": 5,
+    "text": {
+      "kk": "Өзімді жайсыз сезінемін.",
+      "zh": "我不舒服。",
+      "ru": "Я плохо себя чувствую.",
+      "en": "I feel unwell."
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-57",
+    "group": 5,
+    "text": {
+      "kk": "Аудармашы керек.",
+      "zh": "我需要口译员。",
+      "ru": "Нужен переводчик.",
+      "en": "I need an interpreter."
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-58",
+    "group": 5,
+    "text": {
+      "kk": "Қабылдауға қалай жазыламын?",
+      "zh": "如何预约？",
+      "ru": "Как записаться на приём?",
+      "en": "How can I make an appointment?"
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-59",
+    "group": 5,
+    "text": {
+      "kk": "Сақтандыруды қабылдайсыз ба?",
+      "zh": "可以用保险吗？",
+      "ru": "Вы принимаете страховку?",
+      "en": "Do you accept insurance?"
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-60",
+    "group": 5,
+    "text": {
+      "kk": "Досыма хабарласыңызшы.",
+      "zh": "请联系我的朋友。",
+      "ru": "Свяжитесь с моим другом.",
+      "en": "Please contact my friend."
+    },
+    "keywords": [
+      "Көмек",
+      "医疗求助",
+      "Помощь",
+      "Health & help"
+    ]
+  },
+  {
+    "id": "phrase-61",
+    "group": 6,
+    "text": {
+      "kk": "Бұл қанша тұрады?",
+      "zh": "这个多少钱？",
+      "ru": "Сколько это стоит?",
+      "en": "How much does this cost?"
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-62",
+    "group": 6,
+    "text": {
+      "kk": "Мәзір беріңізші.",
+      "zh": "请给我菜单。",
+      "ru": "Меню, пожалуйста.",
+      "en": "May I have the menu?"
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-63",
+    "group": 6,
+    "text": {
+      "kk": "Су беріңізші.",
+      "zh": "请给我水。",
+      "ru": "Воды, пожалуйста.",
+      "en": "Water, please."
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-64",
+    "group": 6,
+    "text": {
+      "kk": "Етсіз тағам бар ма?",
+      "zh": "有无肉菜品吗？",
+      "ru": "Есть блюда без мяса?",
+      "en": "Do you have meat-free dishes?"
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-65",
+    "group": 6,
+    "text": {
+      "kk": "Құрамында жаңғақ бар ма?",
+      "zh": "含坚果吗？",
+      "ru": "Здесь есть орехи?",
+      "en": "Does this contain nuts?"
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-66",
+    "group": 6,
+    "text": {
+      "kk": "Алып кетуге бола ма?",
+      "zh": "能打包吗？",
+      "ru": "Можно с собой?",
+      "en": "Can I get this to go?"
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-67",
+    "group": 6,
+    "text": {
+      "kk": "Шотты беріңізші.",
+      "zh": "请结账。",
+      "ru": "Счёт, пожалуйста.",
+      "en": "The bill, please."
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-68",
+    "group": 6,
+    "text": {
+      "kk": "Басқа өлшемі бар ма?",
+      "zh": "有其他尺码吗？",
+      "ru": "Есть другой размер?",
+      "en": "Is there another size?"
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-69",
+    "group": 6,
+    "text": {
+      "kk": "Киіп көруге бола ма?",
+      "zh": "能试穿吗？",
+      "ru": "Можно примерить?",
+      "en": "May I try it on?"
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-70",
+    "group": 6,
+    "text": {
+      "kk": "Пакет қажет емес.",
+      "zh": "不需要袋子。",
+      "ru": "Пакет не нужен.",
+      "en": "I do not need a bag."
+    },
+    "keywords": [
+      "Дүкен",
+      "购物餐饮",
+      "Покупки",
+      "Shopping & dining"
+    ]
+  },
+  {
+    "id": "phrase-71",
+    "group": 7,
+    "text": {
+      "kk": "Сәлеметсіз бе!",
+      "zh": "您好！",
+      "ru": "Здравствуйте!",
+      "en": "Hello!"
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-72",
+    "group": 7,
+    "text": {
+      "kk": "Рақмет!",
+      "zh": "谢谢！",
+      "ru": "Спасибо!",
+      "en": "Thank you!"
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-73",
+    "group": 7,
+    "text": {
+      "kk": "Кешіріңіз.",
+      "zh": "不好意思。",
+      "ru": "Извините.",
+      "en": "Excuse me."
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-74",
+    "group": 7,
+    "text": {
+      "kk": "Танысқаныма қуаныштымын.",
+      "zh": "很高兴认识你。",
+      "ru": "Приятно познакомиться.",
+      "en": "Nice to meet you."
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-75",
+    "group": 7,
+    "text": {
+      "kk": "Атыңыз кім?",
+      "zh": "您叫什么名字？",
+      "ru": "Как вас зовут?",
+      "en": "What is your name?"
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-76",
+    "group": 7,
+    "text": {
+      "kk": "Баяу айтыңызшы.",
+      "zh": "请说慢一点。",
+      "ru": "Говорите медленнее, пожалуйста.",
+      "en": "Please speak more slowly."
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-77",
+    "group": 7,
+    "text": {
+      "kk": "Мен қазақ тілін үйреніп жүрмін.",
+      "zh": "我在学哈萨克语。",
+      "ru": "Я учу казахский язык.",
+      "en": "I am learning Kazakh."
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-78",
+    "group": 7,
+    "text": {
+      "kk": "Қайта айтыңызшы.",
+      "zh": "请再说一遍。",
+      "ru": "Повторите, пожалуйста.",
+      "en": "Please say that again."
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-79",
+    "group": 7,
+    "text": {
+      "kk": "Ертең кездесеміз бе?",
+      "zh": "明天见面吗？",
+      "ru": "Встретимся завтра?",
+      "en": "Shall we meet tomorrow?"
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  },
+  {
+    "id": "phrase-80",
+    "group": 7,
+    "text": {
+      "kk": "Сау болыңыз!",
+      "zh": "再见！",
+      "ru": "До свидания!",
+      "en": "Goodbye!"
+    },
+    "keywords": [
+      "Қарым-қатынас",
+      "日常社交",
+      "Общение",
+      "Social"
+    ]
+  }
+]

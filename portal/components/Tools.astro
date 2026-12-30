@@ -1,0 +1,166 @@
+---
+import { labels, langs, names, url, type Lang } from "../lib/site";
+import tasks from "../data/checklist.json";
+import stages from "../data/stages.json";
+import phrases from "../data/phrasebook.json";
+import scenes from "../data/scenes.json";
+interface Props {
+  lang: Lang;
+  path: string;
+}
+const { lang, path } = Astro.props,
+  t = labels[lang],
+  defaults = {
+    rent: 150000,
+    deposit: 150000,
+    utilities: 15000,
+    internet: 6000,
+    fee: 0,
+    people: 2,
+    living: 0,
+  };
+---
+
+{
+  path === "tools/rent-calculator" && (
+    <section id="calculator">
+      <>
+        <p>{t.example}</p>
+        <div class="columns">
+          <>
+            <form class="sheet formgrid">
+              {Object.entries(defaults).map(([k, v]) => (
+                <label>
+                  {t[k]} {k !== "people" && "(KZT)"}
+                  <input
+                    name={k}
+                    value={v}
+                    type="number"
+                    min={k === "people" ? 1 : 0}
+                    step={k === "people" ? 1 : "any"}
+                    required={k !== "living"}
+                  />
+                </label>
+              ))}
+            </form>
+            <div class="sheet">
+              <>
+                <div class="outputs" aria-live="polite" />
+                <div class="controls">
+                  <>
+                    <button class="ghost" data-copy-results>
+                      {t.copy}
+                    </button>
+                    <button class="ghost" data-reset>
+                      {t.reset}
+                    </button>
+                  </>
+                </div>
+              </>
+            </div>
+          </>
+        </div>
+      </>
+    </section>
+  )
+}
+{
+  path === "tools/checklist" && (
+    <section id="checklist">
+      <p>{t.checkNote}</p>
+      <div class="sheet">
+        <>
+          <output>0%</output>
+          <progress max="15" value="0" />
+        </>
+      </div>
+      {stages.map((s, i) => (
+        <div class="sheet">
+          <h2>{s[lang]}</h2>
+          {tasks
+            .filter((r) => r.stage === i)
+            .map((r) => (
+              <div class="entry">
+                <label class="task">
+                  <input type="checkbox" value={r.id} />
+                  {r.text[lang]}
+                </label>
+                <a href={url(lang, r.path)} aria-label={t[r.path]}>
+                  ↗
+                </a>
+              </div>
+            ))}
+        </div>
+      ))}
+      <div class="controls">
+        <>
+          <button class="ghost" data-copy-results>
+            {t.copy}
+          </button>
+          <button class="ghost" data-reset>
+            {t.reset}
+          </button>
+        </>
+      </div>
+    </section>
+  )
+}
+{
+  path === "tools/phrasebook" && (
+    <section id="phrasebook">
+      <>
+        <div class="controls sheet">
+          <label>{t.search}<input id="phrase-q" type="search" /></label>
+          <label>
+            {t.filter}
+            <select id="scene">
+              <option value="">{t.all}</option>
+              {scenes.map((s, i) => (
+                <option value={i}>{s[lang]}</option>
+              ))}
+            </select>
+          </label>
+          {["source", "target"].map((k, i) => (
+            <label>
+              {i ? t.target : t.language}
+              <select id={"phrase-" + k}>
+                {langs.map((l) => (
+                  <option
+                    value={l}
+                    selected={l === (i ? (lang === "kk" ? "en" : "kk") : lang)}
+                  >
+                    {names[l]}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ))}
+        </div>
+        <div class="rows">
+          {phrases.map((p) => (
+            <article
+              class="entry phrase"
+              id={p.id}
+              data-group={p.group}
+              data-words={[...Object.values(p.text), ...p.keywords].join(" ")}
+              data-text={JSON.stringify(p.text)}
+            >
+              <div>
+                <small>{scenes[p.group][lang]}</small>
+                <h3>{p.text[lang]}</h3>
+                <p>{p.text[lang === "kk" ? "en" : "kk"]}</p>
+              </div>
+              <button class="copy">{t.copy}</button>
+              <button class="save" data-save={p.id}>
+                {t.save}
+              </button>
+            </article>
+          ))}
+        </div>
+        <p data-empty hidden>
+          {t.none}
+        </p>
+      </>
+    </section>
+  )
+}

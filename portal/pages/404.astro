@@ -1,0 +1,9 @@
+---
+import { url, langs, names, base } from "../lib/site";
+import "../../src/styles/global.css";
+---
+<!doctype html><html lang="kk"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>404 · ЖОЛСЕРІК</title><link rel="icon" href={base+"/favicon.svg"}/>
+<script is:inline>try {document.documentElement.dataset.theme=localStorage.getItem("color-theme")||"system"} catch {}</script>
+</head><body><main class="error-page"><img width="96" height="96" alt="" src={base+"/assets/brand/logo.svg"}/><h1>404 · ЖОЛСЕРІК</h1>
+{langs.map(l=><p><a href={url(l)}>{names[l]} →</a></p>)}</main></body></html>

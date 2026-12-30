@@ -1,0 +1,38 @@
+---
+import "../../src/styles/global.css";
+import { url, langs, names, base } from "../lib/site";
+---
+
+<!doctype html>
+<html lang="kk">
+  <head
+    ><link rel="icon" href={base + "/favicon.svg"} /><meta
+      charset="utf-8"
+    /><meta name="viewport" content="width=device-width" /><script is:inline>try{document.documentElement.dataset.theme=localStorage.getItem("color-theme")||"system"}catch{}</script><title>
+      ЖОЛСЕРІК · JOLSERIK
+    </title></head
+  ><body
+    ><main class="error-page">
+      <h1>ЖОЛСЕРІК</h1><nav>
+        {
+          langs.map((l) => (
+            <p>
+              <a lang={l} href={url(l)}>
+                {names[l]}
+              </a>
+            </p>
+          ))
+        }
+      </nav>
+    </main><script is:inline>
+      let l;
+      try {
+        l = localStorage.getItem("jol-language");
+      } catch {}
+      const links = [...document.querySelectorAll("nav a")];
+      const dest = [l, ...navigator.languages.map((x) => x.split("-")[0]), "kk"]
+        .map((v) => links.find((a) => a.lang === v))
+        .find(Boolean);
+      location.replace(dest.href + location.search + location.hash);
+    </script></body>
+</html>

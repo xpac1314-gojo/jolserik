@@ -1,0 +1,167 @@
+[
+  {
+    "id": "task-1",
+    "stage": 0,
+    "text": {
+      "kk": "Келу бағытын белгілеу",
+      "zh": "规划抵达路线",
+      "ru": "Спланировать маршрут",
+      "en": "Plan your arrival route"
+    },
+    "path": "getting-started"
+  },
+  {
+    "id": "task-2",
+    "stage": 0,
+    "text": {
+      "kk": "Университет байланысын сақтау",
+      "zh": "保存学校联系方式",
+      "ru": "Сохранить контакты вуза",
+      "en": "Save university contacts"
+    },
+    "path": "getting-started"
+  },
+  {
+    "id": "task-3",
+    "stage": 0,
+    "text": {
+      "kk": "Құжат тізімін сұрау",
+      "zh": "索取材料清单",
+      "ru": "Запросить список документов",
+      "en": "Request a document checklist"
+    },
+    "path": "getting-started"
+  },
+  {
+    "id": "task-4",
+    "stage": 1,
+    "text": {
+      "kk": "Тұратын жерді тексеру",
+      "zh": "检查住处",
+      "ru": "Осмотреть жильё",
+      "en": "Inspect your accommodation"
+    },
+    "path": "housing"
+  },
+  {
+    "id": "task-5",
+    "stage": 1,
+    "text": {
+      "kk": "Байланысты реттеу",
+      "zh": "设置手机网络",
+      "ru": "Настроить связь",
+      "en": "Set up mobile service"
+    },
+    "path": "housing"
+  },
+  {
+    "id": "task-6",
+    "stage": 1,
+    "text": {
+      "kk": "Кампусқа жол табу",
+      "zh": "熟悉去校园的路线",
+      "ru": "Найти дорогу в кампус",
+      "en": "Find the route to campus"
+    },
+    "path": "housing"
+  },
+  {
+    "id": "task-7",
+    "stage": 2,
+    "text": {
+      "kk": "Сабақ кестесін алу",
+      "zh": "领取课表",
+      "ru": "Получить расписание",
+      "en": "Get your timetable"
+    },
+    "path": "student-life"
+  },
+  {
+    "id": "task-8",
+    "stage": 2,
+    "text": {
+      "kk": "Студенттік билетті сұрау",
+      "zh": "咨询学生证",
+      "ru": "Уточнить выдачу студбилета",
+      "en": "Ask about your student card"
+    },
+    "path": "student-life"
+  },
+  {
+    "id": "task-9",
+    "stage": 2,
+    "text": {
+      "kk": "Кітапханаға бару",
+      "zh": "参观图书馆",
+      "ru": "Посетить библиотеку",
+      "en": "Visit the library"
+    },
+    "path": "student-life"
+  },
+  {
+    "id": "task-10",
+    "stage": 3,
+    "text": {
+      "kk": "Айлық бюджет құру",
+      "zh": "制定月度预算",
+      "ru": "Составить бюджет",
+      "en": "Set a monthly budget"
+    },
+    "path": "tools/rent-calculator"
+  },
+  {
+    "id": "task-11",
+    "stage": 3,
+    "text": {
+      "kk": "Аялдаманы табу",
+      "zh": "找到附近车站",
+      "ru": "Найти остановку",
+      "en": "Find a nearby bus stop"
+    },
+    "path": "tools/rent-calculator"
+  },
+  {
+    "id": "task-12",
+    "stage": 3,
+    "text": {
+      "kk": "Дүкендерді белгілеу",
+      "zh": "标记附近商店",
+      "ru": "Отметить магазины",
+      "en": "Locate nearby shops"
+    },
+    "path": "tools/rent-calculator"
+  },
+  {
+    "id": "task-13",
+    "stage": 4,
+    "text": {
+      "kk": "Студенттік клубты таңдау",
+      "zh": "了解学生社团",
+      "ru": "Выбрать клуб",
+      "en": "Explore a student club"
+    },
+    "path": "tools/phrasebook"
+  },
+  {
+    "id": "task-14",
+    "stage": 4,
+    "text": {
+      "kk": "Топпен танысу",
+      "zh": "认识同学",
+      "ru": "Познакомиться с группой",
+      "en": "Meet your classmates"
+    },
+    "path": "tools/phrasebook"
+  },
+  {
+    "id": "task-15",
+    "stage": 4,
+    "text": {
+      "kk": "Көмек байланысын сақтау",
+      "zh": "保存学生支持联系方式",
+      "ru": "Сохранить контакты поддержки",
+      "en": "Save student support contacts"
+    },
+    "path": "tools/phrasebook"
+  }
+]

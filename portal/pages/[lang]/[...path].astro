@@ -1,0 +1,221 @@
+---
+import { getCollection } from "astro:content";
+import { Icon } from "astro-icon/components";
+import Layout from "../../../src/layouts/BaseLayout.astro";
+import Search from "../../../src/components/directory/Search.astro";
+import Home from "../../components/Home.astro";
+import Directory from "../../components/Directory.astro";
+import Tools from "../../components/Tools.astro";
+import Guide from "../../components/Guide.astro";
+import Listing from "../../components/Listing.astro";
+import { langs, labels, paths, url, type Lang } from "../../lib/site";
+import { getListings } from "../../../src/lib/getListings";
+import { fields, groupOf } from "../../lib/facets.mjs";
+import resources from "../../data/resources.json";
+import channels from "../../data/channels.json";
+import site from "../../data/site.json";
+export async function getStaticPaths() {
+  const guides = await getCollection("guides"),
+    rows = await getListings();
+  return langs.flatMap((lang) =>
+    [
+      ...paths,
+      ...guides
+        .filter((g) => g.data.lang === lang)
+        .map((g) => "guides/" + g.data.slug),
+      ...rows.map((r) => "listing/" + r.slug),
+    ].map((path) => ({ params: { lang, path: path || undefined } })),
+  );
+}
+const lang = Astro.params.lang as Lang,
+  path = Astro.params.path || "",
+  t = labels[lang];
+const guides = (await getCollection("guides")).filter(
+    (g) => g.data.lang === lang,
+  ),
+  guide = guides.find((g) => path === "guides/" + g.data.slug);
+const rows = await getListings(),
+  listing = rows.find((r) => path === "listing/" + r.slug);
+const title = guide?.data.title || listing?.title[lang] || t[path || "home"];
+const groups = ["housing", "student-life", "getting-started", "exams"];
+---
+
+<Layout {lang} {path} {title}
+  >{
+    !path ? (
+      <Home {lang} />
+    ) : (
+      <>
+        <>
+          <div class="crumb">
+            <a href={url(lang)}>{t.home}</a> /{" "}
+            {guide && (
+              <a href={url(lang, guide.data.group)}>{t[guide.data.group]} / </a>
+            )}
+            {listing && (
+              <a href={url(lang, groupOf(listing.type))}>
+                {t[groupOf(listing.type)]} /{" "}
+              </a>
+            )}
+            {title}
+          </div>
+          <h1 class="page-title">{title}</h1>
+        </>
+        {path in fields && (
+          <Directory {lang} path={path as keyof typeof fields} />
+        )}
+        {path === "opportunities" && (
+          <section class="sheet">
+            <h2>{t.channels}</h2>
+            <p>{t.channelNote}</p>
+            <div class="rows">
+              {channels.map((r) => (
+                <a href={r.url}>{r.name} ↗</a>
+              ))}
+            </div>
+          </section>
+        )}
+        {path.startsWith("tools/") && <Tools {lang} {path} />}
+        {guide && <Guide {lang} {guide} />}
+        {listing && (
+          <Listing
+            {lang}
+            r={listing}
+            related={rows
+              .filter((r) => r.id !== listing.id && r.type === listing.type)
+              .slice(0, 4)}
+          />
+        )}
+        {groups.includes(path) && (
+          <div class="rows">
+            {guides
+              .filter((g) =>
+                path === "student-life"
+                  ? g.data.group !== "exams"
+                  : g.data.group === path,
+              )
+              .map((g) => (
+                <a href={url(lang, "guides/" + g.data.slug)}>
+                  {g.data.title}
+                  <span>↗</span>
+                </a>
+              ))}
+            {(path === "housing"
+              ? ["tools/rent-calculator", "tools/phrasebook"]
+              : path === "getting-started"
+                ? ["tools/checklist"]
+                : []
+            ).map((k) => (
+              <a href={url(lang, k)}>{t[k]} →</a>
+            ))}
+          </div>
+        )}
+        {path === "housing" && (
+          <section class="sheet">
+            <h2>{t.housingSites}</h2>
+            <div class="rows">
+              <a href="https://krisha.kz/arenda/kvartiry/almaty/">
+                Krisha.kz · {t.location} ↗
+              </a>
+              <a href={site.university}>Al-Farabi KazNU ↗</a>
+            </div>
+          </section>
+        )}
+        {["links", "resources"].includes(path) && (
+          <div class="rows">
+            {resources
+              .filter((r) => r.group === path)
+              .map((r) => (
+                <div class="entry">
+                  <a href={r.url}>
+                    <strong>{r.title[lang]} ↗</strong>
+                    <p class="meta">{new URL(r.url).hostname}</p>
+                  </a>
+                  <button class="save" data-save={r.id}>
+                    {t.save}
+                  </button>
+                </div>
+              ))}
+          </div>
+        )}
+        {path === "contribute" && (
+          <div class="sheet">
+            {!site.telegram && !site.googleForms ? (
+              <p>{t.closedChannel}</p>
+            ) : (
+              <div class="rows">
+                {site.telegram && <a href={site.telegram}>Telegram ↗</a>}
+                {site.googleForms && (
+                  <a href={site.googleForms}>Google Forms ↗</a>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+        {["about", "disclaimer"].includes(path) && (
+          <div class="sheet">
+            <h2>ЖОЛСЕРІК · JOLSERIK</h2>
+            <p>{t.intro}</p>
+            <p>{t.project}</p>
+            <p>{t.independent}</p>
+            <p>{t.checkNote}</p>
+            <small>V1.0.2</small>
+          </div>
+        )}
+        {path === "search" && (
+          <section id="global-search">
+            <Search {lang} />
+            <div id="history" class="controls" />
+            <div id="results" class="rows" aria-live="polite" />
+            <div class="empty-state" data-empty hidden>
+              <Icon name="lucide:search-x" />
+              <p>{t.none}</p>
+            </div>
+          </section>
+        )}
+        {path === "bookmarks" && (
+          <section id="bookmarks">
+            <div class="controls">
+              <label>
+                {t.filter}
+                <select id="bm-filter">
+                  {[
+                    "all",
+                    "scholarships",
+                    "exchange",
+                    "opportunities",
+                    "guides",
+                    "resources",
+                    "links",
+                    "tools/phrasebook",
+                  ].map((k) => (
+                    <option value={k}>{t[k]}</option>
+                  ))}
+                </select>
+              </label>
+              <button class="ghost" id="export">
+                {t.export}
+              </button>
+              <label>
+                {t.import}
+                <input
+                  id="import"
+                  type="file"
+                  accept=".json,application/json"
+                />
+              </label>
+              <button class="ghost" id="clear">
+                {t.clear}
+              </button>
+            </div>
+            <div id="results" class="rows" />
+            <div class="empty-state" data-empty>
+              <Icon name="lucide:bookmark" />
+              <p>{t.emptyBookmarks}</p>
+            </div>
+          </section>
+        )}
+      </>
+    )
+  }</Layout
+>

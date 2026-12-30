@@ -1,0 +1,134 @@
+---
+import { Icon } from "astro-icon/components";
+import Grid from "../../src/components/directory/PureGrid.astro";
+import Search from "../../src/components/directory/Search.astro";
+import { base, url, labels, icons, toolPaths, type Lang } from "../lib/site";
+import cats from "../data/categories.json";
+import { getListings } from "../../src/lib/getListings";
+import { getCollection } from "astro:content";
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props,
+  t = labels[lang],
+  descs = ["study", "travel", "work", "accommodation", "practice", "library"];
+const guides = (await getCollection("guides")).filter(
+  (g) => g.data.lang === lang && g.data.group !== "exams",
+);
+const rows = (await getListings()).sort((a, b) =>
+  b.dates.collected.localeCompare(a.dates.collected),
+);
+---
+
+<section class="hero">
+  <div
+    class="hero-copy"
+    style={"--map:url(" + base + "/assets/hero/map-pattern.svg)"}
+  >
+    <div class="eyebrow"><span class="rule"></span>{t.field}</div><h1>
+      {t.slogan}
+    </h1><p>{t.intro}</p><Search {lang} />
+  </div><figure>
+    <picture
+      ><source
+        media="(max-width: 740px)"
+        srcset={base + "/assets/hero/almaty-small.webp"}
+      /><img
+        src={base + "/assets/hero/hero-almaty.webp"}
+        srcset={base +
+          "/assets/hero/almaty-small.webp 520w, " +
+          base +
+          "/assets/hero/hero-almaty.webp 1200w"}
+        sizes="(max-width: 740px) 92vw, 45vw"
+        width="1200"
+        height="800"
+        fetchpriority="high"
+        alt={t.location}
+      /></picture
+    ><figcaption><Icon name="lucide:map-pin" />{t.location}</figcaption>
+  </figure>
+</section>
+<section>
+  <h2>{t.explore}</h2><Grid
+    listings={cats.map((k, i) => ({
+      title: t[k],
+      description: t[descs[i]],
+      href: url(lang, k),
+      icon: icons[k],
+      tone: "tone" + i,
+    }))}
+  />
+</section>
+<section class="panels">
+  {
+    ["latest", "soon"].map((k) => (
+      <div class="panel">
+        <>
+          <h2>
+            <Icon
+              name={
+                k === "latest" ? "lucide:sparkles" : "lucide:calendar-clock"
+              }
+            />
+            {t[k]}
+          </h2>
+          <div data-feed={k}>
+            {rows.map((r) => (
+              <a
+                href={url(lang, "listing/" + r.slug)}
+                data-row={JSON.stringify({
+                  dates: r.dates,
+                  deadlineType: r.deadlineType,
+                  applicationStatus: r.applicationStatus,
+                })}
+                hidden
+              >
+                {r.title[lang]}
+              </a>
+            ))}
+            <p class="muted" data-empty>
+              {t.empty}
+            </p>
+          </div>
+        </>
+      </div>
+    ))
+  }
+</section>
+<section class="welcome">
+  <img
+    loading="lazy"
+    src={base + "/assets/guides/student-guide.webp"}
+    width="600"
+    height="360"
+    alt=""
+  /><div>
+    <h2>{t["getting-started"]}</h2><p>{t.checkNote}</p><a
+      class="button"
+      href={url(lang, "tools/checklist")}>{t.start} →</a>
+  </div>
+</section>
+<section>
+  <h2>{t.guides}</h2><div class="rows">
+    {
+      guides.slice(0,4).map((g) => (
+        <a href={url(lang, "guides/" + g.data.slug)}>
+          {g.data.title}
+          <span>↗</span>
+        </a>
+      ))
+    }
+  </div>
+</section>
+<section>
+  <h2>{t.tools}</h2><Grid
+    listings={toolPaths.map((k) => ({
+      title: t[k],
+      href: url(lang, k),
+      icon: icons[k],
+    }))}
+  />
+</section><section>
+  <a class="strip" href={url(lang, "contribute")}
+    >{t.contribute}<span>→</span></a>
+</section>

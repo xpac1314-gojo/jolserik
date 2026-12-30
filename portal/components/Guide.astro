@@ -1,0 +1,31 @@
+---
+import { render, getCollection, type CollectionEntry } from "astro:content";
+import { labels, url, type Lang } from "../lib/site";
+
+interface Props { lang: Lang; guide: CollectionEntry<"guides"> }
+const { lang, guide } = Astro.props;
+const t = labels[lang];
+const { Content, headings } = await render(guide);
+const related = (await getCollection("guides")).filter(
+  entry => entry.data.lang === lang && entry.data.group === guide.data.group && entry.id !== guide.id
+);
+const date = new Intl.DateTimeFormat(lang,{dateStyle:"medium",timeZone:"Asia/Almaty"}).format(new Date(guide.data.updated));
+---
+<div class="read-progress"></div>
+<div class="handbook">
+  <aside class="sheet handbook-nav">
+    <nav aria-label={t.contents}>
+      <h2>{t.contents}</h2>
+      {headings.map(heading => <p><a href={"#"+heading.slug}>{heading.text}</a></p>)}
+    </nav>
+  </aside>
+  <article class="sheet guide">
+    <p class="meta">{t.updated} · <time datetime={guide.data.updated}>{date}</time></p>
+    <Content />
+    <div class="controls">
+      <a href={guide.data.source}>{t.source} ↗</a>
+      <button class="save" data-save={"guide-"+guide.data.slug}>{t.save}</button>
+    </div>
+  </article>
+</div>
+{related.length>0 && <section><h2>{t.guides}</h2><div class="rows">{related.map(row=><a href={url(lang,"guides/"+row.data.slug)}>{row.data.title} ↗</a>)}</div></section>}

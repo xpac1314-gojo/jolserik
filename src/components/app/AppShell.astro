@@ -1,13 +1,7 @@
 ---
-import Posthog from "../analytics/Posthog.astro";
 import Footer from "./Footer.astro";
 import Navbar from "./Navbar.astro";
-import Banner from "./header/Banner.astro";
+const { lang, path } = Astro.props;
 ---
 
-<div>
-  <Banner />
-  <Navbar />
-  <slot />
-  <Footer />
-</div>
+<Navbar {lang} {path} /><main class="wrap"><slot /></main><Footer {lang} />

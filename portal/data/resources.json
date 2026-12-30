@@ -1,0 +1,387 @@
+[
+  {
+    "id": "resource-kaznu",
+    "title": {
+      "kk": "Al-Farabi KazNU",
+      "zh": "Al-Farabi KazNU",
+      "ru": "Al-Farabi KazNU",
+      "en": "Al-Farabi KazNU"
+    },
+    "url": "https://farabi.university/",
+    "group": "links"
+  },
+  {
+    "id": "resource-study-kz",
+    "title": {
+      "kk": "Study in Kazakhstan",
+      "zh": "Study in Kazakhstan",
+      "ru": "Study in Kazakhstan",
+      "en": "Study in Kazakhstan"
+    },
+    "url": "https://studyinkz.kz/",
+    "group": "links"
+  },
+  {
+    "id": "resource-ielts",
+    "title": {
+      "kk": "IELTS",
+      "zh": "IELTS",
+      "ru": "IELTS",
+      "en": "IELTS"
+    },
+    "url": "https://ielts.org/take-a-test/preparation-resources",
+    "group": "resources"
+  },
+  {
+    "id": "resource-toefl",
+    "title": {
+      "kk": "TOEFL iBT",
+      "zh": "TOEFL iBT",
+      "ru": "TOEFL iBT",
+      "en": "TOEFL iBT"
+    },
+    "url": "https://www.ets.org/toefl/test-takers/ibt/prepare.html",
+    "group": "resources"
+  },
+  {
+    "id": "resource-khan",
+    "title": {
+      "kk": "Khan Academy",
+      "zh": "Khan Academy",
+      "ru": "Khan Academy",
+      "en": "Khan Academy"
+    },
+    "url": "https://www.khanacademy.org/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-mfa",
+    "title": {
+      "kk": "Сыртқы істер министрлігі",
+      "zh": "外交部",
+      "ru": "Министерство иностранных дел",
+      "en": "Ministry of Foreign Affairs"
+    },
+    "url": "https://www.gov.kz/org/mfa?lang=en",
+    "group": "links"
+  },
+  {
+    "id": "resource-science",
+    "title": {
+      "kk": "Ғылым және жоғары білім министрлігі",
+      "zh": "科学与高等教育部",
+      "ru": "Министерство науки и высшего образования",
+      "en": "Ministry of Science and Higher Education"
+    },
+    "url": "https://www.gov.kz/memleket/entities/sci?lang=en",
+    "group": "links"
+  },
+  {
+    "id": "resource-bank",
+    "title": {
+      "kk": "Ұлттық банк",
+      "zh": "哈萨克斯坦国家银行",
+      "ru": "Национальный банк",
+      "en": "National Bank of Kazakhstan"
+    },
+    "url": "https://nationalbank.kz/en",
+    "group": "links"
+  },
+  {
+    "id": "resource-statistics",
+    "title": {
+      "kk": "Ұлттық статистика бюросы",
+      "zh": "国家统计局",
+      "ru": "Бюро национальной статистики",
+      "en": "Bureau of National Statistics"
+    },
+    "url": "https://stat.gov.kz/en/",
+    "group": "links"
+  },
+  {
+    "id": "resource-enbek",
+    "title": {
+      "kk": "Enbek еңбек биржасы",
+      "zh": "Enbek 就业服务",
+      "ru": "Биржа труда Enbek",
+      "en": "Enbek employment exchange"
+    },
+    "url": "https://www.enbek.kz/kk",
+    "group": "links"
+  },
+  {
+    "id": "resource-abai",
+    "title": {
+      "kk": "Абай университеті",
+      "zh": "阿拜大学",
+      "ru": "Университет Абая",
+      "en": "Abai University"
+    },
+    "url": "https://abai.university/",
+    "group": "links"
+  },
+  {
+    "id": "resource-erasmus",
+    "title": {
+      "kk": "Erasmus+",
+      "zh": "Erasmus+",
+      "ru": "Erasmus+",
+      "en": "Erasmus+"
+    },
+    "url": "https://erasmus-plus.ec.europa.eu/",
+    "group": "links"
+  },
+  {
+    "id": "resource-education",
+    "title": {
+      "kk": "Білім беру порталы",
+      "zh": "教育部门门户",
+      "ru": "Портал образования",
+      "en": "Education portal"
+    },
+    "url": "https://www.gov.kz/org/edu?lang=en",
+    "group": "links"
+  },
+  {
+    "id": "resource-digital",
+    "title": {
+      "kk": "Цифрлық даму министрлігі",
+      "zh": "人工智能与数字发展部",
+      "ru": "Министерство цифрового развития",
+      "en": "Ministry of AI and Digital Development"
+    },
+    "url": "https://www.gov.kz/org/maidd?lang=en",
+    "group": "links"
+  },
+  {
+    "id": "resource-skills",
+    "title": {
+      "kk": "Enbek Skills",
+      "zh": "Enbek Skills",
+      "ru": "Enbek Skills",
+      "en": "Enbek Skills"
+    },
+    "url": "https://skills.enbek.kz/",
+    "group": "links"
+  },
+  {
+    "id": "resource-career",
+    "title": {
+      "kk": "Enbek Career",
+      "zh": "Enbek Career",
+      "ru": "Enbek Career",
+      "en": "Enbek Career"
+    },
+    "url": "https://career.enbek.kz/",
+    "group": "links"
+  },
+  {
+    "id": "resource-migration",
+    "title": {
+      "kk": "Enbek Migration",
+      "zh": "Enbek Migration",
+      "ru": "Enbek Migration",
+      "en": "Enbek Migration"
+    },
+    "url": "https://migration.enbek.kz/",
+    "group": "links"
+  },
+  {
+    "id": "resource-compass",
+    "title": {
+      "kk": "Mansap Kompasy",
+      "zh": "Mansap Kompasy",
+      "ru": "Mansap Kompasy",
+      "en": "Mansap Kompasy"
+    },
+    "url": "https://mansap.enbek.kz/",
+    "group": "links"
+  },
+  {
+    "id": "resource-kazaid",
+    "title": {
+      "kk": "Study in Kazakhstan · KazAID",
+      "zh": "Study in Kazakhstan · KazAID",
+      "ru": "Study in Kazakhstan · KazAID",
+      "en": "Study in Kazakhstan · KazAID"
+    },
+    "url": "https://www.gov.kz/org/kazaid/activities/30352?lang=en",
+    "group": "links"
+  },
+  {
+    "id": "resource-ielts-site",
+    "title": {
+      "kk": "IELTS",
+      "zh": "IELTS",
+      "ru": "IELTS",
+      "en": "IELTS"
+    },
+    "url": "https://ielts.org/take-a-test/preparation-resources",
+    "group": "links"
+  },
+  {
+    "id": "resource-ets-site",
+    "title": {
+      "kk": "ETS",
+      "zh": "ETS",
+      "ru": "ETS",
+      "en": "ETS"
+    },
+    "url": "https://www.ets.org/toefl/test-takers/ibt/prepare.html",
+    "group": "links"
+  },
+  {
+    "id": "resource-goethe-site",
+    "title": {
+      "kk": "Goethe-Institut",
+      "zh": "Goethe-Institut",
+      "ru": "Goethe-Institut",
+      "en": "Goethe-Institut"
+    },
+    "url": "https://www.goethe.de/en/spr/prf.html",
+    "group": "links"
+  },
+  {
+    "id": "resource-cambridge-site",
+    "title": {
+      "kk": "Cambridge English",
+      "zh": "Cambridge English",
+      "ru": "Cambridge English",
+      "en": "Cambridge English"
+    },
+    "url": "https://www.cambridgeenglish.org/learners/",
+    "group": "links"
+  },
+  {
+    "id": "resource-mit",
+    "title": {
+      "kk": "MIT OpenCourseWare",
+      "zh": "MIT OpenCourseWare",
+      "ru": "MIT OpenCourseWare",
+      "en": "MIT OpenCourseWare"
+    },
+    "url": "https://ocw.mit.edu/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-openstax",
+    "title": {
+      "kk": "OpenStax",
+      "zh": "OpenStax",
+      "ru": "OpenStax",
+      "en": "OpenStax"
+    },
+    "url": "https://openstax.org/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-openlearn",
+    "title": {
+      "kk": "OpenLearn",
+      "zh": "OpenLearn",
+      "ru": "OpenLearn",
+      "en": "OpenLearn"
+    },
+    "url": "https://www.open.edu/openlearn/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-voa",
+    "title": {
+      "kk": "VOA Learning English",
+      "zh": "VOA Learning English",
+      "ru": "VOA Learning English",
+      "en": "VOA Learning English"
+    },
+    "url": "https://learningenglish.voanews.com/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-zotero",
+    "title": {
+      "kk": "Zotero",
+      "zh": "Zotero",
+      "ru": "Zotero",
+      "en": "Zotero"
+    },
+    "url": "https://www.zotero.org/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-geogebra",
+    "title": {
+      "kk": "GeoGebra",
+      "zh": "GeoGebra",
+      "ru": "GeoGebra",
+      "en": "GeoGebra"
+    },
+    "url": "https://www.geogebra.org/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-phet",
+    "title": {
+      "kk": "PhET",
+      "zh": "PhET",
+      "ru": "PhET",
+      "en": "PhET"
+    },
+    "url": "https://phet.colorado.edu/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-desmos",
+    "title": {
+      "kk": "Desmos",
+      "zh": "Desmos",
+      "ru": "Desmos",
+      "en": "Desmos"
+    },
+    "url": "https://www.desmos.com/calculator",
+    "group": "resources"
+  },
+  {
+    "id": "resource-goethe",
+    "title": {
+      "kk": "Goethe-Institut",
+      "zh": "Goethe-Institut",
+      "ru": "Goethe-Institut",
+      "en": "Goethe-Institut"
+    },
+    "url": "https://www.goethe.de/en/spr/prf.html",
+    "group": "resources"
+  },
+  {
+    "id": "resource-duolingo",
+    "title": {
+      "kk": "Duolingo English Test",
+      "zh": "Duolingo English Test",
+      "ru": "Duolingo English Test",
+      "en": "Duolingo English Test"
+    },
+    "url": "https://englishtest.duolingo.com/prepare",
+    "group": "resources"
+  },
+  {
+    "id": "resource-cambridge",
+    "title": {
+      "kk": "Cambridge English",
+      "zh": "Cambridge English",
+      "ru": "Cambridge English",
+      "en": "Cambridge English"
+    },
+    "url": "https://www.cambridgeenglish.org/learners/",
+    "group": "resources"
+  },
+  {
+    "id": "resource-enbek-skills",
+    "title": {
+      "kk": "Enbek Skills",
+      "zh": "Enbek Skills",
+      "ru": "Enbek Skills",
+      "en": "Enbek Skills"
+    },
+    "url": "https://skills.enbek.kz/",
+    "group": "resources"
+  }
+]

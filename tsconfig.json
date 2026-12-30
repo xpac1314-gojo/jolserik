@@ -1,11 +1,25 @@
 {
   "extends": "astro/tsconfigs/strict",
+  "include": [
+    "portal/**/*",
+    "src/components/app/AppShell.astro",
+    "src/components/app/Navbar.astro",
+    "src/components/app/Footer.astro",
+    "src/components/app/header/ColorSelector.astro",
+    "src/components/directory/Search.astro",
+    "src/components/directory/PureGrid.astro",
+    "src/components/directory/cards/SmallHorizontalCard.astro",
+    "src/layouts/BaseLayout.astro",
+    ".astro/types.d.ts",
+    "modules.d.ts"
+  ],
   "compilerOptions": {
-    "jsx": "preserve",
-    "types": ["./src/types"],
     "baseUrl": ".",
     "paths": {
-      "@*": ["./src/*"]
-    }
+      "@*": [
+        "./src/*"
+      ]
+    },
+    "resolveJsonModule": true
   }
 }

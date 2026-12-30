@@ -1,0 +1,114 @@
+---
+import { deadline } from "../lib/core.mjs";
+import { getListings } from "../../src/lib/getListings";
+import { labels, url, type Lang } from "../lib/site";
+import { fields, groupOf, facets } from "../lib/facets.mjs";
+import field from "../i18n/fields.json";
+interface Props {
+  lang: Lang;
+  path: keyof typeof fields;
+}
+const { lang, path } = Astro.props,
+  t = labels[lang],
+  f: Record<string, string> = field[lang];
+const rows = (await getListings()).filter((r) => groupOf(r.type) === path);
+---
+
+<div class="directory" id="directory">
+  <button class="ghost mobile-filter" id="open-filters">{t.filter}</button
+  ><dialog id="filter-dialog">
+    <button class="ghost" autofocus>{t.close}</button>
+  </dialog><details open class="filters">
+    <summary>{t.filter}</summary><label
+      >{t.search}<input id="dir-q" type="search" /></label
+    >{
+      fields[path].map((k) => (
+        <label>
+          {f[k]}
+          <select data-facet={k}>
+            <option value="">{t.all}</option>
+            {(k === "status"
+              ? [
+                  "upcoming",
+                  "open",
+                  "soon",
+                  "urgent",
+                  "today",
+                  "expired",
+                  "rolling",
+                  "unknown",
+                  "cancelled",
+                ]
+              : ([
+                  ...new Set(rows.flatMap((r) => facets(r)[k] || [])),
+                ] as string[])
+            ).map((v) => (
+              <option value={v}>{f[v] || v}</option>
+            ))}
+          </select>
+        </label>
+      ))
+    }<label
+      ><span
+        ><input style="width:auto" type="checkbox" id="archive" />
+        {t.history}</span
+      ></label
+    ><button class="ghost" id="reset-filter">{t.reset}</button>
+  </details><div>
+    <div class="controls">
+      <strong id="count"></strong><label
+        >{t.sort}<select id="sort"
+          >{
+            ["collected", "deadline", "relevance"].map((k) => (
+              <option value={k}>{f[k] || t[k]}</option>
+            ))
+          }</select
+        ></label>
+    </div><div class="rows">
+      {
+        rows.map((r) => (
+          <article
+            class="sheet listing"
+            hidden={["expired", "cancelled"].includes(deadline(r))}
+            data-record={JSON.stringify({
+              dates: r.dates,
+              deadlineType: r.deadlineType,
+              applicationStatus: r.applicationStatus,
+              facets: facets(r),
+              words: [
+                ...Object.values(r.title),
+                ...Object.values(r.summary),
+                ...r.tags,
+                r.organization,
+              ].join(" "),
+            })}
+          >
+            <>
+              <h3>
+                <a href={url(lang, "listing/" + r.slug)}>{r.title[lang]}</a>
+              </h3>
+              <p>
+                {r.organization} ·{" "}
+                {r.degreeLevels.map((v) => f[v] || v).join(", ")} ·{" "}
+                {r.funding.notes[lang]}
+              </p>
+              <p>{r.summary[lang]}</p>
+              <small data-status />
+            </>{" "}
+            ·{" "}
+            <small>
+              {f.verified} {r.dates.verified}
+            </small>{" "}
+            <button class="save" data-save={r.id}>
+              {t.save}
+            </button>
+          </article>
+        ))
+      }
+    </div><p data-dir-empty class="sheet">{t.empty}</p><div
+      class="controls"
+      id="pages"
+    >
+    </div>
+  </div>
+</div>

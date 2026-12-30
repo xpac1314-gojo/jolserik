@@ -1,0 +1,111 @@
+---
+import { getCollection, render } from "astro:content";
+import type { getListings } from "../../src/lib/getListings";
+import { labels, url, type Lang } from "../lib/site";
+import field from "../i18n/fields.json";
+import { groupOf } from "../lib/facets.mjs";
+interface Props {
+  lang: Lang;
+  r: Awaited<ReturnType<typeof getListings>>[number];
+  related: Awaited<ReturnType<typeof getListings>>;
+}
+const { r, lang, related } = Astro.props,
+  t = labels[lang],
+  f: Record<string, string> = field[lang];
+const articles = await getCollection(
+  "articles",
+  (e) => e.data.listingId === r.id,
+);
+const article = articles.find((e) => e.data.lang === lang) || articles[0];
+const Body = article ? (await render(article)).Content : null;
+---
+
+<article
+  class="sheet guide"
+  data-detail={JSON.stringify({
+    dates: r.dates,
+    deadlineType: r.deadlineType,
+    applicationStatus: r.applicationStatus,
+  })}
+>
+  <p>
+    {
+      [
+        r.organization,
+        ...r.cities,
+        ...r.countries.map((v) => f[v] || v),
+        ...(r.facets.language || []),
+      ].join(" · ")
+    } · <strong data-status></strong>
+  </p><p>{r.summary[lang]}</p>{
+    Body && (
+      <section>
+        {article.data.lang !== lang && (
+          <p>
+            {t.missing} · {article.data.lang}
+          </p>
+        )}
+        <Body />
+      </section>
+    )
+  }<dl>
+    {
+      (["published", "collected", "verified"] as const).map((k) => (
+        <div>
+          <>
+            <dt>{f[k]}</dt>
+            <dd>
+              {r.dates[k]
+                ? new Intl.DateTimeFormat(lang, {
+                    dateStyle: "medium",
+                    timeZone: "Asia/Almaty",
+                  }).format(new Date(r.dates[k]!))
+                : f.undisclosed}
+            </dd>
+          </>
+        </div>
+      ))
+    }
+  </dl><p>
+    {t.deadline} · {r.dates.closes || f.unknown}
+    {r.dates.closes?.length === 10 && f.dateNotice}
+  </p><p data-stale hidden>{f.stale}</p><h2>{f.foreignStudents}</h2><p>
+    {f[r.eligibility.foreignStudents]} · {r.eligibility.notes[lang]}
+  </p><h2>{groupOf(r.type) === "opportunities" ? f.pay : f.funding}</h2><p>
+    {
+      r.funding.amount == null
+        ? f.undisclosed
+        : r.funding.amount + " " + r.funding.currency
+    } · {r.funding.notes[lang]}
+  </p>{
+    Object.entries(r.details).map(([k, v]) => (
+      <div>
+        <>
+          <h2>{f[k] || k}</h2>
+          <p>{v[lang]}</p>
+        </>
+      </div>
+    ))
+  }<p>{f.sourceType} · <span class:list={{official:r.source.type==="official"}}>{f[r.source.type]}</span> · <span class="verified">{f.confirmed}</span></p><p>
+    <a href={r.source.url}>{t.source} · {r.source.name} ↗</a>
+  </p>{
+    r.applicationUrl && (
+      <a class="button" href={r.applicationUrl}>
+        {t.official} ↗
+      </a>
+    )
+  }<div class="controls">
+    <button class="save" data-save={r.id}>{t.save}</button><button
+      class="copy"
+      data-share>{t.share}</button
+    ><a href={url(lang, "contribute")}>{t.contribute}</a>
+  </div>
+</article><div class="rows">
+  {
+    groupOf(r.type) === "exchange" && <a href={url(lang, "exams")}>{t.exams}</a>
+  }{
+    related.map((x) => (
+      <a href={url(lang, "listing/" + x.slug)}>{x.title[lang]}</a>
+    ))
+  }
+</div>
